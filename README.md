@@ -15,7 +15,7 @@ This project is a starting point for development. More details will be added as 
 ### Installation
 
 ```bash
-git clone https://github.com/Ryan/The-Nth-project.git
+git clone https://github.com/Ryan-Deen/The-Nth-project.git
 cd The-Nth-project
 ```
 
